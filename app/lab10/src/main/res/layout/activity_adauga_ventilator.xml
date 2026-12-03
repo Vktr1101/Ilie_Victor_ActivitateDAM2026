@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".AdaugaVentilatorActivity">
+
+    <EditText
+        android:id="@+id/etMarca"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/marca"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/etViteza"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/viteza"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/etPutereConsumata"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/puterea"
+        android:inputType="number" />
+
+    <CheckBox
+        android:id="@+id/cbOscilatie"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/are_oscilatie" />
+
+    <CheckBox
+        android:id="@+id/cbPornit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/este_pornit" />
+
+    <Button
+        android:id="@+id/btnSalveaza"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:text="@string/trimite_datele" />
+
+</LinearLayout>

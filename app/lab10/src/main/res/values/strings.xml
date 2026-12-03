@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">lab10</string>
+    <string name="trimite_datele">Trimite datele</string>
+    <string name="este_pornit">Este pornit?</string>
+    <string name="are_oscilatie">Are oscilatie?</string>
+    <string name="puterea">Puterea</string>
+    <string name="viteza">Viteza</string>
+    <string name="marca">Marca</string>
+    <string name="adauga_ventilator">Adauga ventilator</string>
+    <string name="vezi_ventilatoarele_din_db">Vezi ventilatoarele din DB</string>
+    <string name="cauta_dup_marca">Cauta după marca</string>
+    <string name="cauta">Cauta</string>
+    <string name="toate">Toate</string>
+    <string name="viteza_3"><![CDATA[Viteza >= 3]]></string>
+    <string name="sterge_tot">Sterge tot</string>
+</resources>
